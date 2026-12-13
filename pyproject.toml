@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vanesight"
+version = "1.0.0"
+description = "Log bird sightings and keep a species life list - a single-file, standard-library-only command line tool."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["birds", "birding", "sightings", "life-list", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+vanesight = "vanesight:main"
+
+[tool.setuptools]
+py-modules = ["vanesight"]
